@@ -1,0 +1,1 @@
+![](http://tenuous-grace.weebly.com/uploads/6/5/4/3/65435661/fall-mage-ru_orig.jpg)
